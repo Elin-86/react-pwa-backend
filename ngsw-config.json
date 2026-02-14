@@ -34,7 +34,7 @@
       "cacheConfig": {
         "strategy": "freshness",
         "maxSize": 100,
-        "maxAge": "1d",
+        "maxAge": "0s",
         "timeout": "5s"
       }
     }
